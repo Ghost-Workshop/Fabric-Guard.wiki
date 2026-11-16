@@ -62,4 +62,4 @@ No GUI command is registered in the examined 1.7.10 command tree. Management is 
 
 ### Where can I report problems?
 
-Join our Discord server [https://discord.gg/PACNw3NMfE](https://modrinth.com/mod/fabric-guard). Include your exact versions and steps to reproduce.
+Join our [Discord server](https://discord.gg/PACNw3NMfE). Include your exact versions and steps to reproduce.
